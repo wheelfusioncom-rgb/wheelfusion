@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wheel Fusion Professionals | Glasgow's Trusted Alloy Wheel Experts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #777C6D 0%, #B7B89F 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(119, 124, 109, 0.9), rgba(183, 184, 159, 0.9)), url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1200') center/cover;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #777C6D;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background-color: #B7B89F;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-alt {
+            background-color: white;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #777C6D;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.6rem;
+            color: #777C6D;
+            margin: 2rem 0 1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+        }
+
+        .feature-card h4 {
+            color: #777C6D;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .services-section {
+            background: linear-gradient(135deg, #B7B89F 0%, #CBCBCB 100%);
+            padding: 4rem 0;
+        }
+
+        .services-section h2 {
+            color: white;
+        }
+
+        .service-box {
+            background: white;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            border-left: 5px solid #777C6D;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3 {
+            margin-top: 0;
+        }
+
+        .service-box a {
+            color: #777C6D;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .service-box a:hover {
+            border-bottom-color: #777C6D;
+        }
+
+        .service-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-item {
+            background: #B7B89F;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 200px;
+            margin: 1rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: #777C6D;
+            color: white;
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .contact-section {
+            background: #777C6D;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: white;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        .contact-item h4 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            border-bottom-color: white;
+        }
+
+        .resources-section {
+            background: #CBCBCB;
+            padding: 3rem 0;
+        }
+
+        .resources-section h2 {
+            color: #777C6D;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .resource-link {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            color: #777C6D;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .resource-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            background: #777C6D;
+            color: white;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+
+            .process-steps {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Wheel Fusion Professionals</h1>
+            <p class="tagline">Glasgow's Premier Alloy Wheel Restoration Specialists</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Transform Your Wheels, Transform Your Drive</h2>
+            <p>Your vehicle deserves nothing but the best. From cracked rims to scuffed finishes, we restore alloy wheels to perfection using cutting-edge techniques and premium materials. Trust Glasgow's leading experts to bring your wheels back to life.</p>
+            <a href="https://wheelfusion.com/" class="btn">Wheel Fusion</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Why Choose Us for Your Alloy Wheels?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h4>🔧 Expert Craftsmanship</h4>
+                    <p>Our highly trained technicians bring years of experience in alloy repair, welding, and refinishing to every project.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>⚡ Advanced Technology</h4>
+                    <p>We utilize industry-leading equipment and techniques to deliver precise, long-lasting results every time.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>💎 Premium Quality</h4>
+                    <p>Only the finest coatings, paints, and materials are used to ensure durability and stunning finishes.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>💰 Transparent Pricing</h4>
+                    <p>Affordable rates with no hidden costs. Professional service that fits your budget.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>📍 Convenient Location</h4>
+                    <p>Located in Glasgow with easy access for drivers across the city and surrounding areas.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>✅ Guaranteed Satisfaction</h4>
+                    <p>We stand behind our work with quality guarantees and exceptional customer service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <h2>Our Complete Restoration Services</h2>
+            
+            <div class="service-box">
+                <h3>Alloy Wheel Refurbishment</h3>
+                <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800" alt="Wheel Refurbishment Service" class="service-image">
+                <p>Eliminate scratches, scuffs, and corrosion with our comprehensive refurbishment service. We strip old coatings, repair surface damage, and apply fresh finishes using advanced powder coating or paint techniques. Choose from gloss black, satin silver, diamond cut, and more for a look that perfectly matches your style.</p>
+                <p><a href="https://wheelfusion.com/alloy-wheel-refurbishment-glasgow/">Alloy Wheel Refurbishment →</a></p>
+            </div>
+
+            <div class="service-box">
+                <h3>Custom Wheel Design</h3>
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800" alt="Custom Wheel Design" class="service-image">
+                <p>Make your vehicle truly unique with custom finishes tailored to your vision. From bold two-tone designs to subtle matte finishes and unique color combinations, we create distinctive looks that stand out. Each finish is sealed with durable lacquer for lasting beauty and protection.</p>
+                <p><a href="https://wheelfusion.com/alloy-wheel-customization-glasgow/">Alloy Wheel Customization options →</a></p>
+            </div>
+
+            <div class="service-box">
+                <h3>Professional Wheel Welding</h3>
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800" alt="Wheel Welding Service" class="service-image">
+                <p>Cracked alloys pose serious safety risks. Our precision TIG welding service restores structural integrity to damaged wheels. Every wheel undergoes thorough inspection before and after welding to meet strict safety standards. The welds are expertly smoothed and refinished for an invisible repair.</p>
+                <p><a href="https://wheelfusion.com/alloy-wheel-welding-glasgow/">alloy wheel welding process →</a></p>
+            </div>
+
+            <div class="service-box">
+                <h3>Wheel Straightening Solutions</h3>
+                <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=800" alt="Wheel Straightening" class="service-image">
+                <p>Bent or buckled wheels affect handling, balance, and tire wear. Using hydraulic presses and controlled heat treatment, we carefully restore wheels to their original shape. We also inspect for hidden cracks or structural issues to ensure complete safety and performance.</p>
+                <p><a href="https://wheelfusion.com/alloy-wheel-straightening-glasgow/">alloy wheel straightening →</a></p>
+            </div>
+
+            <div class="service-box">
+                <h3>Crack & Buckle Repairs</h3>
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800" alt="Wheel Repair Service" class="service-image">
+                <p>Don't let damaged wheels compromise your driving experience. We assess damage thoroughly, perform necessary welding or straightening, and refinish surfaces for seamless results. Our repairs restore both strength and appearance, returning your wheels to full functionality.</p>
+                <p><a href="https://wheelfusion.com/alloy-wheel-repair-glasgow/">alloy wheel repair services →</a></p>
+                <p><a href="https://wheelfusion.com/crack-wheel-repair-glasgow/">cracked wheel repair →</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <h2>Our Restoration Process</h2>
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=1200" alt="Restoration Process" class="service-image">
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Inspection</h4>
+                    <p>Detailed examination for damage, cracks, and alignment issues</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Cleaning</h4>
+                    <p>Complete removal of old coatings and contaminants</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Repair</h4>
+                    <p>Welding, straightening, and surface refinishing</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Preparation</h4>
+                    <p>Surface smoothing and coating preparation</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>Coating</h4>
+                    <p>Application of premium finish</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h4>Curing</h4>
+                    <p>Precision temperature baking</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">7</div>
+                    <h4>Quality Check</h4>
+                    <p>Final inspection and approval</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Benefits of Professional Restoration</h2>
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200" alt="Benefits of Restoration" class="service-image">
+            <div class="benefits-list">
+                <div class="benefit-item">Enhanced Vehicle Appearance</div>
+                <div class="benefit-item">Improved Safety & Handling</div>
+                <div class="benefit-item">Increased Durability</div>
+                <div class="benefit-item">Cost-Effective Solution</div>
+                <div class="benefit-item">Eco-Friendly Choice</div>
+                <div class="benefit-item">Extended Wheel Lifespan</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="resources-section">
+        <div class="container">
+            <h2>Additional Resources</h2>
+            <div class="resources-grid">
+                <a href="https://docs.google.com/document/d/e/2PACX-1vTheUjtw-1FZr5oiRIJD_pMhDgTt1BwasFiI6ijIOj2zMS09OVEilqjz0euhZD9NDgK745jVloPAOgc/pub" class="resource-link" target="_blank">📄 Service Guide</a>
+                <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSm6ZjN6VhntAsgKIjzutkqOO_4laO_mrI1COdTcX3IcXsA4ltX9a4vvOjiZuoyRFkP_Z3UGaqYg8Gc/pubhtml" class="resource-link" target="_blank">📊 Pricing Sheet</a>
+                <a href="https://docs.google.com/presentation/d/e/2PACX-1vT_VMkpVXq2pmVxMFm12_hkgPF7hBkiAJZpl3zJQ4dZ3ksBQV6Ul6WfvPlNP3rnQ7zzzp3-FAsv78G0/pub?start=false&loop=false&delayms=3000" class="resource-link" target="_blank">📽️ Gallery Presentation</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSehBN9g5yEGaMLFFoGnO_PjFIZXHNtBpVWyRmvUG_Bp5UniLg/viewform?usp=dialog" class="resource-link" target="_blank">📝 Contact Form</a>
+                <a href="https://www.google.com/maps/d/edit?mid=18MrMo-EcaXD4BcN_VEATN4EzUbBsmUM&usp=sharing" class="resource-link" target="_blank">🗺️ Location Map</a>
+
+<a href="http://www.google.ps/url?q=https://wheelfusion.com//%2F">wheel fusion</a>
+
+<a href="http://images.google.tn/url?q=https://wheelfusion.com//%2F">wheel fusion repair</a>
+<a href="http://maps.google.tn/url?q=https://wheelfusion.com//%2F">alloy wheel fusion</a>
+<a href="http://maps.google.com.lb/url?q=https://wheelfusion.com//%2F">alloy wheel refurbishment</a>
+<a href="http://images.google.com.lb/url?q=https://wheelfusion.com//%2F">wheel fusion services</a>
+<a href="http://maps.google.dz/url?q=https://Luxury Flooring Dubai.ae/%2F">wheel fusion</a>
+<a href="http://images.google.dz/url?q=https://wheelfusion.com//%2F">wheel fusion repair</a>
+<a href="http://www.google.dz/url?q=https://wheelfusion.com//%2F">alloy wheel fusion</a>
+<a href="http://maps.google.com.np/url?q=https://wheelfusion.com//%2F">alloy wheel refurbishment</a>
+<a href="http://images.google.jo/url?q=https://wheelfusion.com//%2F">wheel fusion services</a>
+
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <h2>Get Your Wheels Restored Today</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem;">Contact Glasgow's trusted wheel restoration experts</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>📍 Visit Us</h4>
+                    <p>Unit 6A, 16 Finglen Pl<br>Glasgow G53 7SP<br>United Kingdom</p>
+                </div>
+                <div class="contact-item">
+                    <h4>📞 Call Us</h4>
+                    <p><a href="tel:01418804519">0141 880 4519</a></p>
+                </div>
+                <div class="contact-item">
+                    <h4>✉️ Email Us</h4>
+                    <p><a href="mailto:wheelfusion6@gmail.com">wheelfusion6@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h4>🌐 Website</h4>
+                    <p><a href="https://wheelfusion.com" target="_blank">wheelfusion.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Wheel Fusion Professionals. All rights reserved. | Serving Glasgow, Paisley, East Renfrewshire & Beyond</p>
+        </div>
+    </footer>
+</body>
+</html>
